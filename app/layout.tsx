@@ -18,7 +18,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Mohan Elias – Frontend developer",
+  title: "Mohan Elias – Software Engineer",
   description: "the personal website of mohan elias.",
 };
 

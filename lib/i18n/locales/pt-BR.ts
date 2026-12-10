@@ -2,7 +2,7 @@ import type { LocaleCopy } from "../types";
 
 export const ptBR: LocaleCopy = {
   meta: {
-    title: "Mohan Elias – Desenvolvedor frontend",
+    title: "Mohan Elias – Software Engineer",
     description:
       "Mohan. Frontend em São Paulo, na Empreender. Apps que lojista brasileiro utiliza de verdade — e interfaces que não pareçam IA.",
   },
@@ -51,10 +51,10 @@ export const ptBR: LocaleCopy = {
     },
   },
   copy: {
-    role: "Desenvolvedor frontend",
+    role: "Software Engineer",
     location: "São Paulo, Brasil",
     greeting: "Oi, eu sou o Mohan",
-    tagline: "Desenvolvedor frontend",
+    tagline: "Software Engineer",
     paragraphs: [
       "Eu crio aplicações em {{typescript}} na [[empreender]]. Nela eu faço ferramentas que a maioria dos lojistas brasileiros utiliza, desde o rastreio, checkout, área do cliente, e alguns freelances.",
       "Curiosidade é a chave.",
