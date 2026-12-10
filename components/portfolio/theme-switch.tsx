@@ -47,7 +47,7 @@ export function ThemeSwitch() {
       onClick={handleSwitch}
       aria-label={`Switch to ${next} theme`}
       className={cn(
-        "text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "text-xs text-muted-foreground transition-colors hover:text-foreground",
       )}
     >
       {next}

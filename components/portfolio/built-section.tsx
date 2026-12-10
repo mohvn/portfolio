@@ -7,9 +7,12 @@ export function BuiltSection({ portfolio }: { portfolio: Portfolio }) {
   return (
     <section
       aria-labelledby="projects-heading"
-      className="relative z-10 flex flex-col gap-3"
+      className="relative z-10 space-y-1.5"
     >
-      <h2 id="projects-heading" className="text-sm text-muted-foreground">
+      <h2
+        id="projects-heading"
+        className="font-notes text-xs text-muted-foreground"
+      >
         {ui.sections.projects}
       </h2>
       <ul className="flex flex-col">

@@ -59,17 +59,17 @@ export function PortfolioPage({
       <AsciiSky />
       <div
         className={cn(
-          "site-shell relative z-10 mx-auto w-full max-w-2xl px-5 pb-16 transition-opacity duration-200 ease-out motion-reduce:transition-none sm:px-6",
+          "site-shell relative z-10 mx-auto w-full max-w-lg px-5 pb-16 text-sm leading-[1.625] transition-opacity duration-200 ease-out motion-reduce:transition-none sm:px-6",
           visible ? "opacity-100" : "opacity-0",
         )}
       >
         <SiteHeader locale={locale} onSwitch={animateTo} />
-        <main className="mt-10 flex flex-col gap-section sm:mt-12">
-          <Hero portfolio={portfolio} />
-          <ExperienceSection portfolio={portfolio} locale={locale} />
+        <main className="mt-6 flex flex-col gap-7 sm:mt-8 sm:gap-8">
+          <Hero portfolio={portfolio} locale={locale} />
+          <ExperienceSection portfolio={portfolio} />
           <BuiltSection portfolio={portfolio} />
         </main>
-        <footer className="relative z-10 mt-16 text-sm text-muted-foreground">
+        <footer className="relative z-10 mt-14 text-xs text-muted-foreground">
           {copyright}
         </footer>
       </div>

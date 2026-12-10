@@ -5,6 +5,7 @@
 
 @theme inline {
   --font-sans: var(--font-geist-sans);
+  --font-notes: var(--font-caveat), ui-rounded, cursive;
   --font-mono: var(--font-mono);
 
   --color-background: var(--background);
@@ -278,48 +279,6 @@ html.dark,
 
   .hover\:decoration-foreground-decoration-hover:hover {
     text-decoration-color: var(--foreground-decoration-hover);
-  }
-
-  .chess-board {
-    --chess-light: #efeee9;
-    --chess-dark: #b0aea4;
-    --chess-last: color-mix(in oklab, #c5a35a 42%, var(--chess-light));
-    --chess-selected: color-mix(in oklab, #c5a35a 55%, var(--chess-light));
-  }
-
-  html.dark .chess-board {
-    --chess-light: #4a4a4a;
-    --chess-dark: #2f2f2f;
-    --chess-last: color-mix(in oklab, #c5a35a 28%, var(--chess-dark));
-    --chess-selected: color-mix(in oklab, #c5a35a 38%, var(--chess-dark));
-  }
-
-  html.dark .chess-board img[data-piece="b"] {
-    filter: brightness(1.45) contrast(1.05);
-  }
-
-  .chess-square-light {
-    background-color: var(--chess-light);
-  }
-
-  .chess-square-dark {
-    background-color: var(--chess-dark);
-  }
-
-  .chess-square-last {
-    background-color: var(--chess-last);
-  }
-
-  .chess-square-selected {
-    background-color: var(--chess-selected);
-  }
-
-  .chess-square:hover:not(:disabled) {
-    filter: brightness(0.97);
-  }
-
-  html.dark .chess-square:hover:not(:disabled) {
-    filter: brightness(1.08);
   }
 }
 

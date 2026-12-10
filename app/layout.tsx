@@ -1,10 +1,16 @@
 import type { Metadata } from "next";
 import { GeistSans } from "geist/font/sans";
 import { GeistMono } from "geist/font/mono";
-import { JetBrains_Mono } from "next/font/google";
+import { Caveat, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
 import { ThemeBootstrap } from "@/components/portfolio/theme-bootstrap";
+
+const caveat = Caveat({
+  subsets: ["latin"],
+  weight: ["400", "500"],
+  variable: "--font-caveat",
+});
 
 const jetbrainsMono = JetBrains_Mono({
   subsets: ["latin"],
@@ -29,6 +35,7 @@ export default function RootLayout({
         "h-full",
         GeistSans.variable,
         GeistMono.variable,
+        caveat.variable,
         jetbrainsMono.variable,
       )}
       suppressHydrationWarning

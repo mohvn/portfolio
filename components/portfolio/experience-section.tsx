@@ -1,56 +1,61 @@
-import type { Locale } from "@/lib/i18n/config";
 import type { Portfolio } from "@/lib/i18n";
-import { DottedRow } from "@/components/portfolio/dotted-row";
 
-const MONTHS = {
-  en: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
-  "pt-BR": ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out", "Nov", "Dez"],
-} as const;
-
-function formatMonth(period: string, locale: Locale) {
+function formatMonth(period: string) {
   const [month, year] = period.split(".");
-  const monthIndex = Number(month) - 1;
-  return `${MONTHS[locale][monthIndex] ?? month} ${year.slice(-2)}`;
+  return `${month.padStart(2, "0")}/${year.slice(-2)}`;
 }
 
-export function ExperienceSection({
-  portfolio,
-  locale,
-}: {
-  portfolio: Portfolio;
-  locale: Locale;
-}) {
+export function ExperienceSection({ portfolio }: { portfolio: Portfolio }) {
   const { ui } = portfolio;
 
   return (
     <section
       aria-labelledby="experience-heading"
-      className="relative z-10 flex flex-col gap-3"
+      className="relative z-10 space-y-1.5"
     >
       <h2
         id="experience-heading"
-        className="text-sm text-muted-foreground"
+        className="font-notes text-xs text-muted-foreground"
       >
         {ui.sections.experience}
       </h2>
-      <ul className="flex flex-col">
+      <ul className="space-y-1">
         {portfolio.experience.map((company) => {
           const position = company.positions[0];
           if (!position) return null;
 
-          const start = formatMonth(position.periodStart, locale);
+          const start = formatMonth(position.periodStart);
           const end = position.periodEnd
-            ? formatMonth(position.periodEnd, locale)
+            ? formatMonth(position.periodEnd)
             : ui.present;
-          const meta = `${position.role} · ${start} – ${end}`;
+          const href = "href" in company ? company.href : undefined;
+          const meta = `${position.role} | ${start} – ${end}`;
+
+          const body = (
+            <span className="flex items-baseline justify-between gap-3 text-sm">
+              <span className="shrink-0 text-foreground transition-opacity group-hover:opacity-80">
+                - {company.name}
+              </span>
+              <span className="min-w-0 text-right text-[13px] text-muted-foreground transition-colors group-hover:text-foreground-secondary sm:text-sm">
+                {meta}
+              </span>
+            </span>
+          );
 
           return (
-            <li key={company.id}>
-              <DottedRow
-                title={company.name}
-                meta={meta}
-                href={"href" in company ? company.href : undefined}
-              />
+            <li key={company.id} className="min-w-0">
+              {href ? (
+                <a
+                  href={href}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="group block min-w-0"
+                >
+                  {body}
+                </a>
+              ) : (
+                <div className="min-w-0">{body}</div>
+              )}
             </li>
           );
         })}

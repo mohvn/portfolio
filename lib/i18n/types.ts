@@ -32,6 +32,7 @@ export type LocaleCopy = {
       workflow: string;
       design: string;
     };
+    inbox: string;
     reach: {
       before: string;
       sep: string;
@@ -44,26 +45,6 @@ export type LocaleCopy = {
       linkedin: string;
       email: string;
       copyright: string;
-    };
-    chess: {
-      title: string;
-      you: string;
-      computer: string;
-      yourTurn: string;
-      thinking: string;
-      check: string;
-      checkmateWin: string;
-      checkmateLose: string;
-      stalemate: string;
-      draw: string;
-      newGame: string;
-      hint: string;
-      openLabel: string;
-      close: string;
-      resultWin: string;
-      resultLose: string;
-      resultDraw: string;
-      noMoves: string;
     };
   };
   copy: {

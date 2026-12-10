@@ -28,7 +28,7 @@ export function DottedRow({
   );
 
   const rowClass = cn(
-    "group flex min-w-0 flex-col gap-0.5 py-1 text-sm leading-6 sm:flex-row sm:items-center sm:justify-between sm:gap-0",
+    "group flex min-w-0 flex-col gap-0.5 py-0.5 text-sm leading-[1.625] sm:flex-row sm:items-center sm:justify-between sm:gap-0",
     className,
   );
 

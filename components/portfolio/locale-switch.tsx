@@ -29,7 +29,7 @@ export function LocaleSwitch({
       onClick={handleSwitch}
       aria-label={`Switch language to ${labels[next]}`}
       className={cn(
-        "text-sm text-muted-foreground transition-colors hover:text-foreground",
+        "text-xs text-muted-foreground transition-colors hover:text-foreground",
       )}
     >
       {labels[next]}

@@ -12,7 +12,7 @@ export function SiteHeader({
   onSwitch: (locale: Locale) => void;
 }) {
   return (
-    <header className="relative z-10 mb-14 flex items-center justify-end gap-3">
+    <header className="relative z-10 mb-10 flex items-center justify-end gap-3 text-xs">
       <LocaleSwitch locale={locale} onSwitch={onSwitch} />
       <ThemeSwitch />
     </header>
