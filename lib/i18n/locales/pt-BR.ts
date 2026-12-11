@@ -89,14 +89,6 @@ export const ptBR: LocaleCopy = {
         title: "Sistema Abelha",
         description: "Tabelas e dados imobiliários, sem a bagunça.",
       },
-      sds: {
-        title: "SDS Wiki",
-        description: "Docs técnicas sobre SDS, com busca rápida.",
-      },
-      "lojao-do-bras": {
-        title: "Lojão do Brás",
-        description: "Backend em PHP pra gestão de vale-refeição.",
-      },
     },
     experience: {
       empreender: {

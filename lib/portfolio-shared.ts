@@ -49,16 +49,6 @@ export const projectsShared = [
     href: "https://www.sistema-abelha.com.br",
     status: "live" as const,
   },
-  {
-    id: "sds",
-    href: "#",
-    status: "live" as const,
-  },
-  {
-    id: "lojao-do-bras",
-    href: "#",
-    status: "private" as const,
-  },
 ] as const;
 
 export const experienceShared = [
