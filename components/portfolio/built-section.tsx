@@ -16,19 +16,15 @@ export function BuiltSection({ portfolio }: { portfolio: Portfolio }) {
         {ui.sections.projects}
       </h2>
       <ul className="flex flex-col">
-        {portfolio.projects.map((project) => {
-          const hasLink = project.href !== "#";
-
-          return (
-            <li key={project.id}>
-              <DottedRow
-                title={project.title}
-                meta={project.description}
-                href={hasLink ? project.href : undefined}
-              />
-            </li>
-          );
-        })}
+        {portfolio.projects.map((project) => (
+          <li key={project.id}>
+            <DottedRow
+              title={project.title}
+              meta={project.description}
+              href={project.href}
+            />
+          </li>
+        ))}
       </ul>
     </section>
   );
